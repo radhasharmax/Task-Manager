@@ -1,0 +1,18 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Task List Items -->
+  <circle cx="60" cy="50" r="8" fill="#00CED1"/>
+  <rect x="85" y="44" width="85" height="12" rx="6" fill="#1E90FF"/>
+  
+  <circle cx="60" cy="100" r="8" fill="#1E90FF"/>
+  <rect x="85" y="85" width="70" height="12" rx="6" fill="#0066FF"/>
+  <polygon points="140,85 150,100 140,115" fill="#00CED1"/>
+  
+  <circle cx="60" cy="150" r="8" fill="#00428C"/>
+  <rect x="85" y="135" width="55" height="12" rx="6" fill="#003366"/>
+  
+  <!-- Large Checkmark -->
+  <g transform="translate(140, 110)">
+    <path d="M -20 -10 L 0 15 L 35 -30" stroke="#00CED1" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M -20 -10 L 0 15 L 35 -30" stroke="#6B46C1" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.7"/>
+  </g>
+</svg>
